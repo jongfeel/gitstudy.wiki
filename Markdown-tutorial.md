@@ -9,3 +9,5 @@ Welcome to the gitstudy wiki!
 console.log(`${name}`);
 
 ```
+
+> reference
